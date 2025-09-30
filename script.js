@@ -81,7 +81,13 @@ function generateProblem() {
             let term3 = formatConstant(c);
             
             problem = `${term1}${term2}${term3}`.trim();
-            correctAnswer = `${a+b}x+${c}`;
+            
+            let sum_x = a + b;
+            if (sum_x === 0) {
+                correctAnswer = c.toString();
+            } else {
+                correctAnswer = `${sum_x}x+${c}`;
+            }
             break;
         case 2:
             a = getRandomCoefficient(1, 8);
@@ -95,7 +101,17 @@ function generateProblem() {
             let term4_2 = `${formatCoefficient(d)}y`;
             
             problem = `${term1_2}${term2_2}${term3_2}${term4_2}`.trim();
-            correctAnswer = `${a+c}x+${b+d}y`;
+
+            let sum_x_2 = a + c;
+            let sum_y_2 = b + d;
+            let answer_parts = [];
+            if (sum_x_2 !== 0) {
+                answer_parts.push(`${sum_x_2}x`);
+            }
+            if (sum_y_2 !== 0) {
+                answer_parts.push(`${sum_y_2 > 0 && answer_parts.length > 0 ? '+' : ''}${sum_y_2}y`);
+            }
+            correctAnswer = answer_parts.join('');
             break;
         case 3:
             // 添加更复杂的分配律问题，包含二元项
@@ -152,7 +168,16 @@ function generateProblem() {
                 let term3_4 = `${formatCoefficient(c)}x`;
                 
                 problem = `${term1_4}${term2_4}${term3_4}`.trim();
-                correctAnswer = `${a+b}xy²+${c}x`;
+
+                let sum_xy2 = a + b;
+                let answer_parts_4_1 = [];
+                if (sum_xy2 !== 0) {
+                    answer_parts_4_1.push(`${sum_xy2}xy²`);
+                }
+                if (c !== 0) {
+                    answer_parts_4_1.push(`${c > 0 && answer_parts_4_1.length > 0 ? '+' : ''}${c}x`);
+                }
+                correctAnswer = answer_parts_4_1.join('');
             } else if (problemType4 === 2) {
                 // 类型2: ax²y + bx²y + cxy
                 a = getRandomCoefficient(1, 5);
@@ -164,7 +189,16 @@ function generateProblem() {
                 let term3_4 = `${formatCoefficient(c)}xy`;
                 
                 problem = `${term1_4}${term2_4}${term3_4}`.trim();
-                correctAnswer = `${a+b}x²y+${c}xy`;
+
+                let sum_x2y = a + b;
+                let answer_parts_4_2 = [];
+                if (sum_x2y !== 0) {
+                    answer_parts_4_2.push(`${sum_x2y}x²y`);
+                }
+                if (c !== 0) {
+                    answer_parts_4_2.push(`${c > 0 && answer_parts_4_2.length > 0 ? '+' : ''}${c}xy`);
+                }
+                correctAnswer = answer_parts_4_2.join('');
             } else if (problemType4 === 3) {
                 // 类型3: axy + bx²y + cxy²
                 a = getRandomCoefficient(1, 5);
