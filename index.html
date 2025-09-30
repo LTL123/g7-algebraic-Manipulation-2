@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algebra Practice</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.7.0/math.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>代数练习 - 合并同类项</h1>
+        
+        <!-- 统计区域 -->
+        <div class="stats-container">
+            <div class="stats-item">
+                <span class="stats-label">尝试次数:</span>
+                <span id="attempts-count">0</span>
+            </div>
+            <div class="stats-item">
+                <span class="stats-label">正确次数:</span>
+                <span id="correct-count">0</span>
+            </div>
+            <div class="stats-item">
+                <span class="stats-label">正确率:</span>
+                <span id="accuracy-rate">0%</span>
+            </div>
+            <button id="reset-stats" class="reset-btn">重置统计</button>
+        </div>
+        
+        <div class="level-selector">
+            <button id="level1" class="active">Level 1</button>
+            <button id="level2">Level 2</button>
+            <button id="level3">Level 3</button>
+        </div>
+        <div class="problem-container">
+            <p id="problem"></p>
+        </div>
+        <div class="answer-container">
+            <div id="answer-display"></div>
+            <div class="symbol-buttons">
+                 <button class="symbol-btn" id="btn-x"><i>x</i></button>
+                 <button class="symbol-btn" id="btn-x2"><i>x</i>²</button>
+                 <button class="symbol-btn" id="btn-y"><i>y</i></button>
+                 <button class="symbol-btn" id="btn-y2"><i>y</i>²</button>
+                 <button class="symbol-btn" id="btn-multiply">·</button>
+                 <button class="symbol-btn" id="btn-plus">+</button>
+                 <button class="symbol-btn" id="btn-minus">−</button>
+                 <button class="symbol-btn" id="btn-1">1</button>
+                 <button class="symbol-btn" id="btn-2">2</button>
+                 <button class="symbol-btn" id="btn-3">3</button>
+                 <button class="symbol-btn" id="btn-4">4</button>
+                 <button class="symbol-btn" id="btn-5">5</button>
+                 <button class="symbol-btn" id="btn-6">6</button>
+                 <button class="symbol-btn" id="btn-7">7</button>
+                 <button class="symbol-btn" id="btn-8">8</button>
+                 <button class="symbol-btn" id="btn-9">9</button>
+                 <button class="symbol-btn" id="btn-0">0</button>
+                 <button id="clear-btn">Clear</button>
+             </div>
+            <button id="submit">Submit</button>
+        </div>
+        <div class="result-container">
+            <p id="result"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

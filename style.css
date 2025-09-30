@@ -1,0 +1,166 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+    font-family: 'Times New Roman', 'KaTeX_Main', serif;
+    font-size: 2.2em;
+}
+
+/* 统计区域样式 */
+.stats-container {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.stats-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 100px;
+}
+
+.stats-label {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.stats-item span:last-child {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2c3e50;
+    font-family: 'Times New Roman', 'KaTeX_Main', serif;
+}
+
+#accuracy-rate {
+    color: #27ae60 !important;
+}
+
+.reset-btn {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+}
+
+.reset-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 107, 107, 0.4);
+    background: linear-gradient(135deg, #ee5a24 0%, #ff6b6b 100%);
+}
+
+.level-selector button {
+    margin: 0.5rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.problem-container {
+    margin: 2rem 0;
+    font-size: 1.8rem;
+    font-family: 'Times New Roman', 'KaTeX_Main', serif;
+    font-style: italic;
+    letter-spacing: 0.05em;
+    padding: 1rem;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.answer-container input {
+    padding: 0.5rem;
+    font-size: 1rem;
+}
+
+#answer-display {
+    min-height: 2rem;
+    padding: 0.5rem;
+    border: 2px solid #007bff;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+    background-color: white;
+    font-size: 1.4rem;
+    font-family: 'Times New Roman', 'KaTeX_Main', serif;
+    font-style: italic;
+    letter-spacing: 0.05em;
+}
+
+.symbol-buttons {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.symbol-btn {
+    padding: 0.5rem;
+    font-size: 1.2rem;
+    border: 1px solid #ccc;
+    background-color: #f8f9fa;
+    cursor: pointer;
+    border-radius: 4px;
+    font-family: 'Times New Roman', 'KaTeX_Main', serif;
+    font-style: italic;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+.symbol-btn:hover {
+    background-color: #007bff;
+    color: white;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+#clear-btn {
+    padding: 0.5rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.answer-container button {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.result-container {
+    margin-top: 1rem;
+    text-align: center;
+    font-size: 1.3rem;
+    font-family: 'Times New Roman', 'KaTeX_Main', serif;
+    font-weight: bold;
+}
